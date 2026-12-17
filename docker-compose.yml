@@ -1,0 +1,24 @@
+# Docker Compose for MerkleLab
+# Full-stack container orchestration
+
+name: MerkleLab
+
+services:
+  web:
+    build:
+      context: ./apps/web
+      dockerfile: Dockerfile
+    container_name: MerkleLab-web
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+    restart: unless-stopped
+    networks:
+      - MerkleLab-network
+
+networks:
+  MerkleLab-network:
+    driver: bridge
+
+volumes:

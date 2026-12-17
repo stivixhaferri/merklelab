@@ -1,0 +1,3 @@
+{
+  "extends": "@MerkleLab/config/tsconfig.base.json"
+}

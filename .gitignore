@@ -1,0 +1,55 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Next.js / build output
+.next/
+out/
+dist/
+build/
+*.tsbuildinfo
+next-env.d.ts
+.turbo/
+
+# Tauri / Rust
+apps/web/src-tauri/target/
+apps/web/src-tauri/gen/
+
+# Local databases
+*.db
+*.db-shm
+*.db-wal
+
+# Environment
+.env
+.env*.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# AI assistant files
+.claude/
+CLAUDE.md
+AGENTS.md
+.cursor/
+.cursorrules
+
+# Editors & OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Testing
+coverage/
+
+# Misc
+*.tgz
+.cache/
+tmp/
+temp/
+.bts/recovery

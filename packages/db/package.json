@@ -1,0 +1,23 @@
+{
+  "name": "@MerkleLab/db",
+  "type": "module",
+  "exports": {
+    ".": {
+      "default": "./src/index.ts"
+    }
+  },
+  "scripts": {
+    "check-types": "tsc --noEmit",
+    "db:generate": "drizzle-kit generate",
+    "db:studio": "drizzle-kit studio"
+  },
+  "dependencies": {
+    "@tauri-apps/plugin-sql": "^2.3.0",
+    "drizzle-orm": "^0.45.3"
+  },
+  "devDependencies": {
+    "@MerkleLab/config": "*",
+    "drizzle-kit": "^0.31.11",
+    "typescript": "^6.0.3"
+  }
+}

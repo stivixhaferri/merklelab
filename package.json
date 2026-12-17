@@ -1,0 +1,27 @@
+{
+  "name": "MerkleLab",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "type": "module",
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "check-types": "turbo check-types",
+    "dev:web": "turbo -F web dev",
+    "desktop:dev": "npm run desktop:dev --workspace web",
+    "desktop:build": "npm run desktop:build --workspace web",
+    "db:generate": "turbo -F @MerkleLab/db db:generate",
+    "db:studio": "turbo -F @MerkleLab/db db:studio",
+    "test": "npm run test --workspace web"
+  },
+  "devDependencies": {
+    "@MerkleLab/config": "*",
+    "@types/node": "^26.6.4",
+    "turbo": "2.10.11",
+    "typescript": "^6.0.3"
+  },
+  "packageManager": "npm@11.19.0"
+}
